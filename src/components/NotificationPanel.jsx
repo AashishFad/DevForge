@@ -83,7 +83,7 @@ return ( <FiCheckCircle
 );
 }
 
-```
+
 if (type === "warning") {
   return (
     <FiAlertTriangle
@@ -99,7 +99,7 @@ return (
     className="text-blue-600 dark:text-blue-400"
   />
 );
-```
+
 
 };
 
@@ -110,19 +110,19 @@ if (type === "success") {
 return "bg-green-50 dark:bg-green-950/40";
 }
 
-```
+
 if (type === "warning") {
   return "bg-yellow-50 dark:bg-yellow-950/40";
 }
 
 return "bg-blue-50 dark:bg-blue-950/40";
-```
+
 
 };
 
 return ( <div className="absolute right-0 top-12 w-96 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-gray-200 dark:border-slate-700 z-50 overflow-hidden text-gray-900 dark:text-white">
 
-```
+
   {/* Header */}
 
   <div className="flex items-center justify-between px-4 py-3 border-b border-gray-200 dark:border-slate-700">

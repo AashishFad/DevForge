@@ -6,7 +6,7 @@ color = "blue",
 }) => {
 return ( <div className="bg-white dark:bg-slate-800 rounded-xl shadow p-6 transition-colors">
 
-```
+
   <div className="flex items-center justify-between">
 
     <div>
