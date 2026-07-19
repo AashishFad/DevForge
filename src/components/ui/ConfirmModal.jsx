@@ -15,7 +15,7 @@ return ( <Modal
    maxWidth="max-w-md"
  >
 
-
+```
   <p className="text-gray-600 dark:text-gray-300 mb-6">
     {message}
   </p>
