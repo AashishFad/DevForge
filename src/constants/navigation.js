@@ -4,8 +4,8 @@ import {
   FiCheckSquare,
   FiFileText,
   FiSettings,
+  FiGithub,
 } from "react-icons/fi";
-
 const navigation = [
   {
     name: "Dashboard",
@@ -28,10 +28,14 @@ const navigation = [
     icon: FiFileText,
   },
   {
+    name: "GitHub",
+    path: "/github",
+    icon: FiGithub,
+  },
+  {
     name: "Settings",
     path: "/settings",
     icon: FiSettings,
   },
 ];
-
 export default navigation;
