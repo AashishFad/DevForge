@@ -18,6 +18,7 @@ import {
   FiPlusCircle,
   FiGitPullRequest,
   FiLayers,
+  FiActivity,
 } from "react-icons/fi";
 import { motion, AnimatePresence } from "framer-motion";
 import { useGithub } from "../context/GithubContext";
