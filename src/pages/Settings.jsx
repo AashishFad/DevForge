@@ -57,7 +57,7 @@ const Settings = () => {
         </h1>
 
         <p className="text-gray-500 dark:text-gray-400 mt-2">
-          Manage your DevForge preferences.
+          Manage your VeyForge preferences.
         </p>
 
       </div>

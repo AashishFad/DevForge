@@ -17,14 +17,14 @@ export const ThemeProvider = ({
   ] = useState(() => {
     return (
       localStorage.getItem(
-        "devforge_theme"
+        "VeyForge_theme"
       ) || "light"
     );
   });
 
   useEffect(() => {
     localStorage.setItem(
-      "devforge_theme",
+      "VeyForge_theme",
       theme
     );
 

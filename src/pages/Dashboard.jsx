@@ -98,7 +98,7 @@ const Dashboard = () => {
         </h1>
 
         <p className="text-gray-500 dark:text-gray-400 mt-2">
-          Welcome back to DevForge.
+          Welcome back to VeyForge.
           Here's your productivity overview.
         </p>
 
@@ -277,7 +277,7 @@ const Dashboard = () => {
                 {notes.length}
               </span>{" "}
 
-              notes saved in DevForge.
+              notes saved in VeyForge.
 
             </p>
 

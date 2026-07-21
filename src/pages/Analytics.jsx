@@ -97,7 +97,7 @@ const Analytics = () => {
         </h1>
 
         <p className="text-gray-500 mt-2">
-          Track your DevForge productivity
+          Track your VeyForge productivity
           and project progress.
         </p>
       </div>

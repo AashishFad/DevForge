@@ -9,7 +9,7 @@ const NotificationContext =
   createContext();
 
 const STORAGE_KEY =
-  "devforge_notifications";
+  "VeyForge_notifications";
 
 export const NotificationProvider = ({
   children,

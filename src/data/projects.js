@@ -8,7 +8,7 @@ const projects = [
   },
   {
     id: 2,
-    name: "DevForge",
+    name: "VeyForge",
     technology: "React + Vite",
     progress: 20,
     status: "Planning",

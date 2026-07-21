@@ -9,7 +9,7 @@ const notes = [
   },
   {
     id: 2,
-    title: "DevForge Ideas",
+    title: "VeyForge Ideas",
     content:
       "Add analytics, calendar, resources, and a dark mode system.",
     category: "Ideas",
