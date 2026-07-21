@@ -55,7 +55,7 @@ const Sidebar = ({
         <div className="h-16 px-6 text-2xl font-bold border-b border-slate-700 dark:border-slate-800 flex items-center justify-between shrink-0">
 
           <span>
-            DevForge
+            VeyForge
           </span>
 
           {/* Close Button */}
